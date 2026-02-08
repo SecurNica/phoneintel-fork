@@ -1,0 +1,21 @@
+# Ignorer le fichier contenant la clé API et autres variables sensibles
+.env
+
+# Ignorer les fichiers logs
+*.log
+
+# Ignorer les fichiers Python compilés
+*.pyc
+*.pyo
+
+# Ignorer les répertoires de cache Python
+__pycache__/
+
+# Ignorer les fichiers de configuration de l'éditeur
+.vscode/
+.idea/
+
+# Ignorer les fichiers systèmes spécifiques à l'OS
+.DS_Store      # macOS
+Thumbs.db      # Windows
+Desktop/       
